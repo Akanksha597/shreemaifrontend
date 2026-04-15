@@ -1,0 +1,83 @@
+.hero {
+  position: relative;
+  background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.9) 40%,
+      rgba(0, 0, 0, 0.5) 70%,
+      rgba(0, 0, 0, 0.2) 100%
+    ),
+    url("/Assests/letstallkbanner.jpg"); /* optional background */
+  background-size: cover;
+  background-position: center;
+  padding: 6px 20px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* TITLE */
+.title {
+  color: #fff;
+  font-size: 35px;
+  font-weight: 700;
+  
+
+}
+.subtitle{
+  color: #fff;
+  margin-bottom: 30px;
+
+}
+/* BUTTON */
+.btn {
+  background: linear-gradient(135deg, #F9C60C, #F9C60C);
+  color: #000000;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(79, 140, 255, 0.4);
+}
+
+/* RIGHT IMAGE */
+.imageWrapper {
+  position: relative;
+  height: 80%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.image {
+  max-width: 80%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0px 20px 40px rgba(0, 0, 0, 0.6));
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .title {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .btn {
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 50px 15px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+}

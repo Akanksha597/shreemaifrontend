@@ -1,0 +1,82 @@
+.title {
+  font-size: 2rem;
+}
+
+/* Main Card */
+.card {
+
+  border-radius: 16px;
+  padding: 20px;
+  height: 100%;
+  transition: 0.3s ease;
+   box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 45px rgba(0, 0, 0, 0.1);
+}
+
+/* Fixed image container */
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 300px; /* SAME HEIGHT for all */
+  border-radius: 0px;
+  overflow: hidden;
+}
+
+/* Image fit */
+
+
+/* Image center */
+.imgBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Blue Overlay (center card) */
+.overlayBlue {
+  background: #2f4b7c;
+  color: white;
+  padding: 15px;
+}
+
+/* Red Overlay (bottom cards) */
+.overlayRed {
+  background:#ffc800;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Flex cards */
+.flexCard {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f8f9fa;
+  border-radius: 16px;
+  padding: 15px;
+  height: 100%;
+  transition: 0.3s;
+}
+
+.flexCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .flexCard {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .overlayRed {
+    width: 100%;
+  }
+}

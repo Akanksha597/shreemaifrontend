@@ -1,0 +1,133 @@
+/* --- EXISTING NAV STYLES --- */
+.navContainer {
+  height: 80px;
+  background: #000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+}
+
+.logo { 
+height: 50px;
+ }
+
+.navLink {
+  color: #fff !important;
+  font-weight: 500;
+  font-size: 0.95rem;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* --- MOBILE TOGGLE (BURGER) --- */
+.mobileToggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 991px) {
+  .mobileToggle { display: block !important; }
+}
+
+/* --- MOBILE OVERLAY --- */
+.mobileOverlay {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 9999; 
+  padding: 20px 30px 100px 30px; /* Reduced top padding for the X */
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* NEW: The Close Button inside the menu */
+.closeBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobileLink {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  padding: 20px 0;
+  border-bottom: 1px solid #222;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: none;
+}
+
+.mobileSubMenu {
+  background: #111;
+  border-radius: 12px;
+  margin-top: 10px;
+  padding: 5px 15px;
+}
+
+.mobileSubItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #ccc;
+  padding: 15px 0;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+/* --- DESKTOP MEGA MENU --- */
+.megaMenu {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%) !important;
+  width: 1000px;
+  background: #fff;
+  border-radius: 0 0 20px 20px;
+  display: flex;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+
+.megaLeft { width: 35%; background: #050a15; padding: 50px; color: #fff; }
+.megaRight { width: 65%; padding: 40px; background: #fff; }
+
+.serviceItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #333;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.2s;
+  text-decoration: none;
+}
+
+.serviceItem:hover { background: #f8fafc; color: #ff4d4d; }
+
+.contactBtn {
+  background: #ffc800;
+  color: #000;
+  border-radius: 50px;
+  padding: 10px 25px;
+  font-weight: 700;
+  border: none;
+}

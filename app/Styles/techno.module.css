@@ -1,0 +1,51 @@
+.techGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Individual Tech Box */
+.techBox {
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  animation: floatUpDown 4s ease-in-out infinite;
+  transition: transform 0.4s ease;
+}
+
+/* Floating motion */
+@keyframes floatUpDown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Tech Image with automatic grayscale-color pulse */
+.techImage {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  filter: grayscale(100%) brightness(0.9);
+  animation: colorShift 4s infinite ease-in-out;
+  transition: all 0.5s ease;
+}
+
+/* Automatic black-white to color animation */
+@keyframes colorShift {
+  0%, 100% {
+    filter: grayscale(100%) brightness(0.9);
+    opacity: 0.8;
+  }
+  50% {
+    filter: grayscale(0%) brightness(1);
+    opacity: 1;
+  }
+}
